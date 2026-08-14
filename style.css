@@ -1,0 +1,44 @@
+body{
+  background-color: #b7e4c7;
+}
+
+h1
+{
+  color: #f8f7f2;
+  text-align: center;
+}
+
+.container {
+  background-color: #f8f7f2;
+  padding: 10px;
+  border-radius: 10px;
+}
+.hvad_beløb{
+  display: flex;
+  justify-content: space-between;
+}
+
+#hvad, #beløb{
+  width: 40%; 
+  border-radius: 5px;
+  margin: 5px;
+  border: 1px solid #b7e4c7;  
+}
+.ialt{
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+ 
+}
+
+#date {
+  border-radius: 10px;
+  border: 1px solid #b7e4c7;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImpulsGris</title>
+  </head>
+  <body>
+    <h1>ImpulsGris</h1>
+    <div class = container>
+      <label for= "date">Dato</label>
+      <input type ="date" id="date">
+      <h2>
+        Næsten ved at købe?
+      </h2>
+      <div class =hvad_beløb>
+        <label for = hvad>
+          Hvad?
+        </label>
+        <input type="text" id=hvad>
+        <label for = beløb>
+          Beløb?
+        </label>
+        <input type ="number" id= beløb>
+        <button id = "gem">Gem</button>
+      </div>
+        <br>
+        <div class = ialt>
+          Du har sparet:
+      </div>
+      <div class = "total"></div>
+     </div>
+    <p>Du var næsten ved at købe:</p>
+    <ul id = "liste"></ul>
+    <script src="./script.js"></script>
+  </body>
+</html>
